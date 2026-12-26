@@ -1,0 +1,73 @@
+{
+  "application_id": "app-20261114105804-0001",
+  "input_events": 50000,
+  "delivered_events": 25004,
+  "cities": [
+    {
+      "city": "Market-1",
+      "revenue_cents": 5275836,
+      "revenue_usd": 52758.36,
+      "delivered_events": 1667,
+      "average_usd": 31.64868626274745
+    },
+    {
+      "city": "Market-2",
+      "revenue_cents": 31459475,
+      "revenue_usd": 314594.75,
+      "delivered_events": 12284,
+      "average_usd": 25.61012292412895
+    },
+    {
+      "city": "Market-3",
+      "revenue_cents": 722468,
+      "revenue_usd": 7224.68,
+      "delivered_events": 235,
+      "average_usd": 30.74331914893617
+    },
+    {
+      "city": "Market-4",
+      "revenue_cents": 29056648,
+      "revenue_usd": 290566.48,
+      "delivered_events": 9780,
+      "average_usd": 29.710274028629854
+    },
+    {
+      "city": "Market-5",
+      "revenue_cents": 924622,
+      "revenue_usd": 9246.22,
+      "delivered_events": 389,
+      "average_usd": 23.769203084832906
+    },
+    {
+      "city": "Market-6",
+      "revenue_cents": 1456181,
+      "revenue_usd": 14561.81,
+      "delivered_events": 649,
+      "average_usd": 22.437303543913714
+    }
+  ],
+  "top5_restaurants": [
+    {
+      "restaurant_id": "DD-2-6865",
+      "delivered_events": 387
+    },
+    {
+      "restaurant_id": "DD-2-314",
+      "delivered_events": 381
+    },
+    {
+      "restaurant_id": "DD-2-1311",
+      "delivered_events": 359
+    },
+    {
+      "restaurant_id": "DD-2-1686",
+      "delivered_events": 331
+    },
+    {
+      "restaurant_id": "DD-2-6074",
+      "delivered_events": 319
+    }
+  ],
+  "first_revenue_action_seconds": 11.238913836999927,
+  "counting_policy": "DELIVERED events, including injected duplicates, as requested in part 2. Not unique-order revenue."
+}

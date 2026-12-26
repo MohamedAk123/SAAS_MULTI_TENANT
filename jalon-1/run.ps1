@@ -1,4 +1,4 @@
-﻿﻿param([switch]$Build)
+﻿param([switch]$Build)
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 $otherEnv = Join-Path $PSScriptRoot '../jalon-2/.env'

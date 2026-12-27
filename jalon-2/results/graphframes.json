@@ -1,0 +1,144 @@
+{
+  "application_id": "app-20261114164923-0001",
+  "vertices": 290,
+  "edges": 626,
+  "tenants": [
+    {
+      "tenant_id": "tenant-1",
+      "vertices": 33,
+      "edges": 63,
+      "resources": 18
+    },
+    {
+      "tenant_id": "tenant-2",
+      "vertices": 106,
+      "edges": 258,
+      "resources": 91
+    },
+    {
+      "tenant_id": "tenant-3",
+      "vertices": 17,
+      "edges": 21,
+      "resources": 2
+    },
+    {
+      "tenant_id": "tenant-4",
+      "vertices": 91,
+      "edges": 218,
+      "resources": 76
+    },
+    {
+      "tenant_id": "tenant-5",
+      "vertices": 20,
+      "edges": 29,
+      "resources": 5
+    },
+    {
+      "tenant_id": "tenant-6",
+      "vertices": 23,
+      "edges": 37,
+      "resources": 8
+    }
+  ],
+  "motifs": 1641,
+  "inter_tenant_edges": 0,
+  "negative_tests_rejected": [
+    "cross_tenant",
+    "duplicate_id",
+    "orphan_edge"
+  ],
+  "degree_seconds": 5.870829902999958,
+  "motif_seconds": 2.6387284309998904,
+  "anomalies": [
+    {
+      "id": "tenant-1:resource:DD-1-1145",
+      "tenant_id": "tenant-1",
+      "rule": "incoming CAN_ACCESS >= 3",
+      "value": 3,
+      "reason": "All three roles can access this resource; ordinary resources allow one or two roles."
+    },
+    {
+      "id": "tenant-1:user:0",
+      "tenant_id": "tenant-1",
+      "rule": "roles >= 3",
+      "value": 3,
+      "reason": "Simulated broad-role operator; review required, not evidence of fraud."
+    },
+    {
+      "id": "tenant-2:resource:DD-2-1076",
+      "tenant_id": "tenant-2",
+      "rule": "incoming CAN_ACCESS >= 3",
+      "value": 3,
+      "reason": "All three roles can access this resource; ordinary resources allow one or two roles."
+    },
+    {
+      "id": "tenant-2:user:0",
+      "tenant_id": "tenant-2",
+      "rule": "roles >= 3",
+      "value": 3,
+      "reason": "Simulated broad-role operator; review required, not evidence of fraud."
+    },
+    {
+      "id": "tenant-3:resource:DD-3-3164",
+      "tenant_id": "tenant-3",
+      "rule": "incoming CAN_ACCESS >= 3",
+      "value": 3,
+      "reason": "All three roles can access this resource; ordinary resources allow one or two roles."
+    },
+    {
+      "id": "tenant-3:user:0",
+      "tenant_id": "tenant-3",
+      "rule": "roles >= 3",
+      "value": 3,
+      "reason": "Simulated broad-role operator; review required, not evidence of fraud."
+    },
+    {
+      "id": "tenant-4:resource:DD-4-1229",
+      "tenant_id": "tenant-4",
+      "rule": "incoming CAN_ACCESS >= 3",
+      "value": 3,
+      "reason": "All three roles can access this resource; ordinary resources allow one or two roles."
+    },
+    {
+      "id": "tenant-4:user:0",
+      "tenant_id": "tenant-4",
+      "rule": "roles >= 3",
+      "value": 3,
+      "reason": "Simulated broad-role operator; review required, not evidence of fraud."
+    },
+    {
+      "id": "tenant-5:resource:DD-5-5221",
+      "tenant_id": "tenant-5",
+      "rule": "incoming CAN_ACCESS >= 3",
+      "value": 3,
+      "reason": "All three roles can access this resource; ordinary resources allow one or two roles."
+    },
+    {
+      "id": "tenant-5:user:0",
+      "tenant_id": "tenant-5",
+      "rule": "roles >= 3",
+      "value": 3,
+      "reason": "Simulated broad-role operator; review required, not evidence of fraud."
+    },
+    {
+      "id": "tenant-6:resource:DD-6-1319",
+      "tenant_id": "tenant-6",
+      "rule": "incoming CAN_ACCESS >= 3",
+      "value": 3,
+      "reason": "All three roles can access this resource; ordinary resources allow one or two roles."
+    },
+    {
+      "id": "tenant-6:user:0",
+      "tenant_id": "tenant-6",
+      "rule": "roles >= 3",
+      "value": 3,
+      "reason": "Simulated broad-role operator; review required, not evidence of fraud."
+    }
+  ],
+  "source": "Kaggle restaurant identifiers; users, roles and access relations are an explicit simulation as required by part 6.",
+  "thresholds": {
+    "user_roles": 3,
+    "resource_role_access": 3
+  },
+  "version": "0.8.4-spark3.5-s_2.12"
+}
